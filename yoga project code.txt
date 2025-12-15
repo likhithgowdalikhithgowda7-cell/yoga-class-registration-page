@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunrie Yoga Studio — Registration</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2? ..
+family=Montserrat:wght@600;700;900&family=Inter:wght@300;400;600&display=swap"
+rel="stylesheet">
+<style>
+:root{
+--bg:white;
+--card:white;
+--primary:orange;
+--accent:green;
+--muted:grey;
+--radius:14px;
+font-family:'Inter',sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#222;line-height:1.5}
+/* Header */
+header{
+background:white;
+padding:15px 25px;
+box-shadow:0 2px 10px rgba(0,0,0,.05);
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;top:0;z-index:100;
+}
+nav a{
+text-decoration:none;
+header h1{
+    margin:0;font-family:'Montserrat',sans-serif;font-size:22px;font-weight:900
+}
+
+margin-left:15px;
+color:#222;
+font-weight:600;
+}
+nav a.cta{
+background:var(--primary);
+color:#fff;
+padding:8px 14px;
+border-radius:8px;
+}
+/* Hero */
+.hero{
+position:relative;
+height:55vh;
+min-height:420px;
+overflow:hidden;
+}
+.hero img{
+width:100%;
+height:100%;
+object-fit:cover;
+filter:brightness(.65);
+}
+.hero-content{
+position:absolute;
+top:0;left:0;right:0;bottom:0;
+display:flex;
+flex-direction:column;
+justify-content:center;
+padding:40px;
+}
+/* main heading → RED */
+.hero-content h2{
+margin:0 0 10px;
+font-size:2.5rem;
+font-family:'Montserrat',sans-serif;
+font-weight:900;
+color:#ff3b3b;
+text-shadow:3px 3px 10px rgba(0,0,0,0.4);
+}
+/* quote → BLACK */
+.hero-content .intro-text{
+max-width:650px;
+font-size:1.15rem;
+line-height:1.6;
+font-weight:500;
+margin-bottom:18px;
+color:#000000;
+text-shadow:none;
+}
+.btn{
+display:inline-block;
+padding:10px 20px;
+border-radius:10px;
+text-decoration:none;
+font-weight:600;
+}
+.btn-primary{background:var(--primary);color:#fff}
+.stats-section{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:30px 20px;
+max-width:1100px;
+margin:-40px auto 40px auto;
+}
+.stat-box{
+background:#ffffff;
+padding:25px 30px;
+border-radius:16px;
+box-shadow:0 4px 18px rgba(0,0,0,0.08);
+text-align:center;
+flex:1;
+min-width:200px;
+}
+.stat-box h2{
+font-size:2rem;
+font-weight:900;
+margin:0;
+color:#222;
+}
+.stat-box p{
+margin:5px 0 0;
+color:#6b6b6b;
+font-weight:600;
+}
+/* Classes */
+.section{
+padding:40px 20px;
+max-width:1100px;
+margin:auto;
+}
+.section h3{
+font-family:'Montserrat',sans-serif;
+margin-bottom:10px;
+font-weight:800;
+}
+.classes-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+.class-card{
+background:#fff;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 4px 15px rgba(0,0,0,.07);
+}
+.class-card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+.class-card .info{
+padding:15px;
+}
+.price{
+color:var(--primary);
+font-weight:700;
+}
+/* Subscription Plans */
+.plans{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+margin-top:15px;
+}
+.plan{
+flex:1;
+min-width:200px;
+background:#fff;
+padding:15px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 4px 15px rgba(0,0,0,.07);
+}
+.plan.featured{
+border:2px dashed var(--accent);
+transform:translateY(-5px);
+}
+/* Form */
+.form-box{
+background:#fff;
+padding:25px;
+border-radius:12px;
+box-shadow:0 4px 15px rgba(0,0,0,.07);
+max-width:700px;
+margin:auto;
+}
+label{font-weight:600;display:block;margin-top:10px}
+input,select,textarea{
+width:100%;
+padding:10px;
+border-radius:8px;
+border:1px solid #ddd;
+margin-top:5px;
+}
+.submit-btn{
+margin-top:20px;
+width:100%;
+background:var(--primary);
+color:#fff;
+padding:12px;
+border:none;
+border-radius:8px;
+font-size:16px;
+font-weight:700;
+cursor:pointer;
+}
+footer{
+text-align:center;
+padding:20px;
+margin-top:40px;
+color:var(--muted);
+}
+@media (max-width:700px){
+.hero-content h2{font-size:1.9rem}
+.stats-section{flex-direction:column}
+}
+
+</style>
+</head>
+<body>
+<header>
+<h1>Sunrise Yoga Studio</h1>
+<nav>
+<a href="#classes">Classes</a>
+<a href="#register" class="cta">Register</a>
+</nav>
+</header>
+<!-- Hero -->
+<section class="hero">
+<img src="https://images.unsplash.com/photo-1554344727-
+40d7d4f7a4d4?q=80&w=1600" alt="">
+<div class="hero-content">
+<h2>Find your Balance — Start Your Yoga Journey</h2>
+<!-- INTRO QUOTE IN BLACK -->
+<p class="intro-text">
+Find your breath. Build your practice. Welcome to BlueSky, a serene space to learn
+Hatha, Vinyasa, and Yin yoga with experienced instructors.
+</p>
+<a href="#register" class="btn btn-primary">Join Now</a>
+</div>
+</section>
+<!-- STATS SECTION -->
+<section class="stats-section">
+<div class="stat-box">
+<h2>12+</h2>
+<p>Weekly Classes</p>
+</div>
+<div class="stat-box">
+<h2>3</h2>
+<p>Skill Levels</p>
+</div>
+<div class="stat-box">
+<h2>1000+</h2>
+<p>Happy Students</p>
+</div>
+</section>
+<!-- Classes Section -->
+<section id="classes" class="section">
+
+<h3>Yoga Classes & Timings</h3>
+<div class="classes-grid">
+<div class="class-card">
+<img src="https://images.unsplash.com/photo-1552196563-
+55cd4e45efb3?auto=format&fit=crop&w=900&q=80" alt="">
+<div class="info">
+<h4>Vinyasa Flow</h4>
+<p>Mon, Wed, Fri — 7:00 AM / 6:00 PM</p>
+<p class="price">₹300 per class</p>
+</div>
+</div>
+<div class="class-card">
+<img src="https://images.unsplash.com/photo-1506126613408-
+eca07ce68773?auto=format&fit=crop&w=900&q=80" alt="">
+<div class="info">
+<h4>Hatha & Alignment</h4>
+<p>Tue, Thu — 8:00 AM / 5:30 PM</p>
+<p class="price">₹250 per class</p>
+</div>
+</div>
+<div class="class-card">
+<img src="https://images.unsplash.com/photo-1544367567-
+0f2fcb009e0b?auto=format&fit=crop&w=900&q=80" alt="">
+<div class="info">
+<h4>Yin & Restorative</h4>
+<p>Sat — 9:00 AM • Sun — 7:30 AM</p>
+<p class="price">₹200 per class</p>
+</div>
+</div>
+<div class="class-card">
+<img src="https://images.unsplash.com/photo-1552053831-
+71594a27632d?auto=format&fit=crop&w=900&q=80" alt="">
+<div class="info">
+<h4>Power Yoga</h4>
+<p>Mon, Wed — 8:00 PM</p>
+<p class="price">₹350 per class</p>
+</div>
+</div>
+</div>
+<!-- Subscriptions -->
+<h3 style="margin-top:40px;">Subscription Plans</h3>
+<div class="plans">
+<div class="plan">
+<h4>Drop-in</h4>
+<p>₹300 / session</p>
+</div>
+<div class="plan featured">
+<h4>Monthly</h4>
+<p>₹2400 / month (8 classes)</p>
+</div>
+<div class="plan">
+<h4>Unlimited</h4>
+<p>₹4500 / month</p>
+</div>
+</div>
+</section>
+<!-- Registration Form -->
+<section id="register" class="section">
+<h3>Register Now</h3>
+<div class="form-box">
+<form action="mailto:hello@yoga.com" method="post" enctype="text/plain">
+<label>Full Name *</label>
+<input type="text" name="name" required>
+<label>Email *</label>
+<input type="email" name="email" required>
+<label>Phone *</label>
+<input type="tel" name="phone" required pattern="[0-9]{10}"
+placeholder="9876543210">
+<label>Select Class *</label>
+<select name="class" required>
+<option>Vinyasa Flow — 7 AM / 6 PM</option>
+<option>Hatha & Alignment — 8 AM / 5:30 PM</option>
+<option>Yin & Restorative — Weekend</option>
+<option>Power Yoga — 8 PM</option>
+</select>
+<label>Select Subscription *</label>
+<select name="subscription" required>
+<option>Drop-in — ₹300</option>
+<option>Monthly — ₹2400</option>
+<option>Unlimited — ₹4500</option>
+</select>
+<label>Medical Notes (optional)</label>
+<textarea name="notes" rows="3"></textarea>
+<button class="submit-btn">Submit Registration</button>
+</form>
+</div>
+</section>
+<footer>
+</footer>
+© 2025 Sunrise Yoga Studio • Bengaluru
+</body>
+</html>
